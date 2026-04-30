@@ -193,7 +193,7 @@ Pokud rostlinu nepoznáš, napiš u názvu "Neznámá rostlina" a u ostatních p
                         "type": "image_url",
                         "image_url": {
                             "url": f"data:image/jpeg;base64,{b64}",
-                            "detail": "low"  # šetří tokeny
+                            "detail": "high"
                         }
                     },
                     {"type": "text", "text": prompt}
